@@ -20,5 +20,9 @@ A virtuális gépét természetesen saját felelősségére mindenki kedvére m�
 ### Aláírás, vizsga
 * Az aláírás feltétele egy elméleti zh legalább 2-es szintre való teljesítése
 * A vizsgára valamilyen előre egyeztetett témában írt szoftvert kell bemutatni, megvédeni
-* A beadandó lehet:
+* A beadandó lehet (ezek csak ötletek):
   * Játék
+  * Demo (lásd [Vakondok 2 dokumentumfilm](https://www.youtube.com/watch?v=Z-keHkcTZD4) )
+  * Valamilyen fejlett technika bemutatása (csontváz animáció, részecske effektek, stb)
+  * Fizikai szimuláció
+  * stb...
