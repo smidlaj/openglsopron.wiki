@@ -21,4 +21,4 @@ A virtuális gépét természetesen saját felelősségére mindenki kedvére m�
 * Az aláírás feltétele egy elméleti zh legalább 2-es szintre való teljesítése
 * A vizsgára valamilyen előre egyeztetett témában írt szoftvert kell bemutatni, megvédeni
 * A beadandó lehet:
-* * Játék
+  * Játék
