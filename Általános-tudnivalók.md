@@ -16,3 +16,9 @@ Készítettem egy virtuális gépet, amit VirtualBox segítségével lehet futta
 Felhasználónév: student
 Jelszó (student és root): szóköz
 A virtuális gépét természetesen saját felelősségére mindenki kedvére módosíthatja.
+
+### Aláírás, vizsga
+* Az aláírás feltétele egy elméleti zh legalább 2-es szintre való teljesítése
+* A vizsgára valamilyen előre egyeztetett témában írt szoftvert kell bemutatni, megvédeni
+* A beadandó lehet:
+* * Játék
